@@ -1,0 +1,5 @@
+CREATE TABLE app_user (
+    user_id INT ALWAYS AS IDENTITY PRIMARY KEY,
+    username VARCHAR(20) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,
+)
